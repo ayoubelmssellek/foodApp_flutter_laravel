@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ImageHelper {
-  static const String baseUrl = 'http://192.168.1.12:8000';
+  static const String baseUrl = 'http://ipaddress:8000';
 
   static String getImageUrl(String? imagePath) {
     if (imagePath == null || imagePath.isEmpty) {
